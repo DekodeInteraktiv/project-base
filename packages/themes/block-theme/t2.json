@@ -6,7 +6,6 @@
 	"extensions": true,
 	"mu-extensions": [
 		"t2/accessibility-improvements",
-		"t2/allow-svg-uploads",
 		"t2/button-icon",
 		"t2/custom-block-margin",
 		"t2/disable-block-directory",
