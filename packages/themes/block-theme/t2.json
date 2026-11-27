@@ -14,7 +14,6 @@
 		"t2/disable-custom-css",
 		"t2/disable-emoji",
 		"t2/disable-feeds",
-		"t2/disable-xmlrpc",
 		"t2/enqueue-theme-block-styles",
 		"t2/environment-label",
 		"t2/image-credit",
