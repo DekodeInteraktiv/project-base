@@ -9,16 +9,16 @@
 
 	.wp-block-search__inside-wrapper {
 		position: relative;
-		gap: 0.5rem;
+		gap: var(--wp--preset--spacing--10);
 	}
 
 	.wp-block-search__button {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.5rem;
+		gap: var(--wp--preset--spacing--10);
 		padding: 0;
 		border: 0;
-		border-radius: 100px;
+		border-radius: var(--wp--preset--border-radius--50);
 		background: transparent;
 		color: var(--wp--preset--color--foreground);
 		font-size: inherit;
@@ -41,9 +41,9 @@
 	}
 
 	.wp-block-search__input {
-		padding: 0.75rem 1rem;
+		padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--30);
 		border: 1px solid #947a62;
-		border-radius: 0.5rem;
+		border-radius: var(--wp--preset--border-radius--20);
 		background: #fff;
 		color: var(--wp--preset--color--foreground);
 
@@ -51,7 +51,7 @@
 			appearance: none;
 			inline-size: 1.5rem;
 			block-size: 1.5rem;
-			border-radius: 100px;
+			border-radius: var(--wp--preset--border-radius--50);
 			background: #d0d5ed var(--search-clear-icon) center / 1rem no-repeat;
 			cursor: pointer;
 		}
@@ -66,13 +66,13 @@
 
 		.wp-block-search__input {
 			flex: 1;
-			padding-inline-start: 3.5rem;
+			padding-inline-start: calc(var(--wp--preset--spacing--30) * 2 + 1.5rem);
 		}
 
 		.wp-block-search__button {
 			position: absolute;
 			inset-block: 0;
-			inset-inline-start: 1rem;
+			inset-inline-start: var(--wp--preset--spacing--30);
 			margin-block: auto;
 			block-size: 1.5rem;
 			gap: 0;
