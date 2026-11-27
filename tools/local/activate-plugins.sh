@@ -2,6 +2,8 @@
 
 plugins=(
 	# list plugins.
+	safe-svg
+	two-factor
 )
 
 for i in "${plugins[@]}"
