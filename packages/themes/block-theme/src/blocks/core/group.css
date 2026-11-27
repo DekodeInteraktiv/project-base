@@ -1,6 +1,6 @@
 .wp-block-group.has-background,
 .wp-block-group.has-background.alignwide {
-	padding: var(--wp--preset--spacing--50);
+	padding: var(--wp--preset--spacing--40);
 }
 
 .wp-block-group.has-background.alignfull {
