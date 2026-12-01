@@ -32,6 +32,9 @@
 		"*.css": [
 			"wp-scripts lint-style"
 		],
+		"*.php": [
+			"./vendor/bin/phpcs"
+		],
 		"*.{js,ts,tsx}": [
 			"prettier --write",
 			"wp-scripts lint-js"
