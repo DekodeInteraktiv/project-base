@@ -5,7 +5,7 @@
 		"@csstools/postcss-global-data": "^4.0.0",
 		"@wordpress/dependency-extraction-webpack-plugin": "^7.1.0",
 		"@wordpress/prettier-config": "^5.1.0",
-		"@wordpress/scripts": "^37.1.0",
+		"@wordpress/scripts": "^37.2.0",
 		"autoprefixer": "^10.6.2",
 		"browser-sync": "^3.0.4",
 		"cssnano": "^9.9.0",
