@@ -1,6 +1,6 @@
 .wp-block-media-text,
 .wp-block-media-text.has-media-on-the-right {
-	gap: var(--wp--preset--spacing--50);
+	gap: var(--wp--preset--spacing--40);
 	grid-template-columns: 1fr 1fr;
 }
 

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2719af1e8cda81e3f4349bbc17c453cc",
+    "content-hash": "5ab22a473ffda0599a4d52b4b7487b86",
     "packages": [
         {
             "name": "composer/installers",
@@ -150,8 +150,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2024-06-24T20:46:46+00:00",
-            "published-time": "2024-06-24T21:01:36+00:00"
+            "time": "2024-06-24T20:46:46+00:00"
         },
         {
             "name": "dekode/block-theme",
@@ -256,8 +255,7 @@
                 "issues": "https://github.com/inpsyde/wp-translation-downloader/issues",
                 "source": "https://github.com/inpsyde/wp-translation-downloader/tree/2.6"
             },
-            "time": "2025-05-28T12:02:26+00:00",
-            "published-time": "2025-05-28T12:03:22+00:00"
+            "time": "2025-05-28T12:02:26+00:00"
         },
         {
             "name": "roots/bedrock-autoloader",
@@ -332,8 +330,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-09T23:11:00+00:00",
-            "published-time": "2026-03-09T23:15:52+00:00"
+            "time": "2026-03-09T23:11:00+00:00"
         },
         {
             "name": "roots/wordpress",
@@ -376,8 +373,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-22T13:26:54+00:00",
-            "published-time": "2026-10-28T17:16:37+00:00"
+            "time": "2026-03-22T13:26:54+00:00"
         },
         {
             "name": "roots/wordpress-core-installer",
@@ -444,8 +440,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-03-22T03:17:23+00:00",
-            "published-time": "2026-03-22T03:22:05+00:00"
+            "time": "2026-03-22T03:17:23+00:00"
         },
         {
             "name": "roots/wordpress-no-content",
@@ -516,8 +511,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-10-28T17:15:58+00:00",
-            "published-time": "2026-10-28T17:16:09+00:00"
+            "time": "2026-10-28T17:15:58+00:00"
         },
         {
             "name": "symfony/dotenv",
@@ -591,8 +585,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-26T10:31:34+00:00",
-            "published-time": "2026-08-30T21:43:37+00:00"
+            "time": "2026-07-26T10:31:34+00:00"
         },
         {
             "name": "t2/admin",
@@ -974,6 +967,24 @@
             "homepage": "https://wordpress.org/plugins/imagify/"
         },
         {
+            "name": "wpackagist-plugin/safe-svg",
+            "version": "2.5.2",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/safe-svg/",
+                "reference": "tags/2.5.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/safe-svg.2.5.2.zip"
+            },
+            "require": {
+                "composer/installers": "^1.0 || ^2.0"
+            },
+            "type": "wordpress-plugin",
+            "homepage": "https://wordpress.org/plugins/safe-svg/"
+        },
+        {
             "name": "wpackagist-plugin/spinupwp",
             "version": "1.9.1",
             "source": {
@@ -1105,8 +1116,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-05-06T08:26:05+00:00",
-            "published-time": "2026-05-06T12:56:03+00:00"
+            "time": "2026-05-06T08:26:05+00:00"
         },
         {
             "name": "dekode/coding-standards",
@@ -1150,8 +1160,7 @@
                 "issues": "https://github.com/DekodeInteraktiv/coding-standards/issues",
                 "source": "https://github.com/DekodeInteraktiv/coding-standards/tree/6.6.0"
             },
-            "time": "2026-07-29T07:17:56+00:00",
-            "published-time": "2026-07-29T07:18:20+00:00"
+            "time": "2026-07-29T07:17:56+00:00"
         },
         {
             "name": "phpcompatibility/php-compatibility",
@@ -1213,8 +1222,7 @@
                 "issues": "https://github.com/PHPCompatibility/PHPCompatibility/issues",
                 "source": "https://github.com/PHPCompatibility/PHPCompatibility"
             },
-            "time": "2019-12-27T09:44:58+00:00",
-            "published-time": "2019-12-27T10:11:56+00:00"
+            "time": "2019-12-27T09:44:58+00:00"
         },
         {
             "name": "phpcompatibility/phpcompatibility-paragonie",
@@ -1290,8 +1298,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2025-09-19T17:43:28+00:00",
-            "published-time": "2025-09-19T17:46:46+00:00"
+            "time": "2025-09-19T17:43:28+00:00"
         },
         {
             "name": "phpcompatibility/phpcompatibility-wp",
@@ -1366,8 +1373,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2025-10-18T00:05:59+00:00",
-            "published-time": "2025-10-18T00:08:18+00:00"
+            "time": "2025-10-18T00:05:59+00:00"
         },
         {
             "name": "phpcsstandards/phpcsextra",
@@ -1449,8 +1455,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-07-27T11:13:17+00:00",
-            "published-time": "2026-07-27T11:19:59+00:00"
+            "time": "2026-07-27T11:13:17+00:00"
         },
         {
             "name": "phpcsstandards/phpcsutils",
@@ -1543,8 +1548,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-07-27T10:28:41+00:00",
-            "published-time": "2026-07-27T10:36:31+00:00"
+            "time": "2026-07-27T10:28:41+00:00"
         },
         {
             "name": "squizlabs/php_codesniffer",
@@ -1623,8 +1627,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-08-06T00:17:32+00:00",
-            "published-time": "2026-08-06T01:05:02+00:00"
+            "time": "2026-08-06T00:17:32+00:00"
         },
         {
             "name": "wp-coding-standards/wpcs",
@@ -1690,8 +1693,7 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-07-27T11:53:23+00:00",
-            "published-time": "2026-07-27T11:55:52+00:00"
+            "time": "2026-07-27T11:53:23+00:00"
         }
     ],
     "aliases": [],
@@ -1706,5 +1708,5 @@
     "platform-overrides": {
         "php": "8.5"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
