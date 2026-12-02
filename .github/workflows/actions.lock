@@ -21,9 +21,6 @@ workflows:
     '.github/workflows/security-deps.yml':
         - 'actions/checkout@v5.0.0'
         - 'symfonycorp/security-checker-action@v4'
-    '.github/workflows/security-psalm.yml':
-        - 'actions/checkout@v5.0.0'
-        - 'github/codeql-action@v2'
 dependencies:
     'actions/cache@v4.3.0':
         ref: 'v4.3.0'
@@ -40,11 +37,6 @@ dependencies:
         commit: 'sha1-a0853c24544627f65ddf259abe73b1d18a591444'
         owner_id: 44036562
         repo_id: 189476904
-    'github/codeql-action@v2':
-        ref: 'v2'
-        commit: 'sha1-b8d3b6e8af63cde30bdc382c0bc28114f4346c88'
-        owner_id: 9919
-        repo_id: 259445878
     'ionbazan/composer-diff-action@v1.2.0':
         ref: 'v1.2.0'
         commit: 'sha1-3140157575f6a67799cc80248ae35f5fb303ab15'
