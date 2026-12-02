@@ -22,6 +22,7 @@
 		"postcss-mixins": "^12.1.2",
 		"postcss-nesting": "^14.0.3",
 		"prettier": "^3.9.10",
+		"syncpack": "^15.3.4",
 		"turbo": "^2.11.10"
 	},
 	"engines": {
@@ -54,11 +55,11 @@
 		"lint:format": "prettier --check .",
 		"lint:js": "wp-scripts lint-js",
 		"lint:js:fix": "wp-scripts lint-js --fix",
-		"lint:syncpack": "npx syncpack lint",
+		"lint:syncpack": "syncpack lint",
 		"prepare": "husky",
 		"start": "turbo run start",
 		"start-sync": "npm-run-all --parallel start browsersync:start",
-		"update-dependencies": "npx syncpack update",
+		"update-dependencies": "syncpack update",
 		"wp-env": "wp-env"
 	},
 	"syncpack": {

@@ -1,7 +1,6 @@
 /**
  * External dependencies
  */
-const { sync: globSync } = require('fast-glob');
 const path = require('path');
 const fs = require('fs');
 
@@ -24,10 +23,10 @@ function getPackageEntryPoints() {
 	const entries = getWebpackEntryPoints('script')();
 
 	// Append entry points for each block stylesheet.
-	globSync('./src/blocks/*/*.css', { onlyFiles: true }).forEach((file) => {
+	fs.globSync('src/blocks/*/*.css').forEach((file) => {
 		const parentDir = path.parse(file).dir.split(path.sep).pop();
 		const fileName = path.parse(file).name;
-		entries[`blocks/${parentDir}/${fileName}`] = file;
+		entries[`blocks/${parentDir}/${fileName}`] = `./${file}`;
 	});
 
 	return entries;
