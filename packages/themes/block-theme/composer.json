@@ -3,7 +3,7 @@
 	"name": "dekode/block-theme",
 	"description": "Block Theme",
 	"type": "wordpress-theme",
-	"license": "GPL-3.0-or-later",
+	"license": "GPL-2.0-or-later",
 	"version": "1.0.0",
 	"require-dev": {
 		"wp-cli/i18n-command": "~2.6.0"
