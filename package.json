@@ -40,6 +40,7 @@
 	},
 	"packageManager": "npm@11.16.0",
 	"private": true,
+	"license": "GPL-2.0-or-later",
 	"scripts": {
 		"browsersync:start": "node browsersync.config.js",
 		"build": "turbo run build",
