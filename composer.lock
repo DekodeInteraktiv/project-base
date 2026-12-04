@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2719af1e8cda81e3f4349bbc17c453cc",
+    "content-hash": "92415e2c5d7533e887eeeaacee586375",
     "packages": [
         {
             "name": "composer/installers",
@@ -337,7 +337,7 @@
         },
         {
             "name": "roots/wordpress",
-            "version": "7.1.4",
+            "version": "7.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/roots/wordpress.git",
@@ -368,7 +368,7 @@
             ],
             "support": {
                 "issues": "https://github.com/roots/wordpress/issues",
-                "source": "https://github.com/roots/wordpress/tree/7.1.4"
+                "source": "https://github.com/roots/wordpress/tree/7.1.5"
             },
             "funding": [
                 {
@@ -377,7 +377,7 @@
                 }
             ],
             "time": "2026-03-22T13:26:54+00:00",
-            "published-time": "2026-10-28T17:16:37+00:00"
+            "published-time": "2026-11-18T17:14:22+00:00"
         },
         {
             "name": "roots/wordpress-core-installer",
@@ -449,23 +449,23 @@
         },
         {
             "name": "roots/wordpress-no-content",
-            "version": "7.1.4",
+            "version": "7.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WordPress/WordPress.git",
-                "reference": "7.1.4"
+                "reference": "7.1.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.w.org/release/wordpress-7.1.4-no-content.zip",
-                "reference": "7.1.4",
-                "shasum": "1dd4bfa7b13dec725c0062a3fb62ba0536cb8699"
+                "url": "https://downloads.w.org/release/wordpress-7.1.5-no-content.zip",
+                "reference": "7.1.5",
+                "shasum": "360c3644ce4e382e254aa4f0c1e56d5082efe2ff"
             },
             "require": {
                 "php": ">= 7.4"
             },
             "provide": {
-                "wordpress/core-implementation": "7.1.4"
+                "wordpress/core-implementation": "7.1.5"
             },
             "suggest": {
                 "ext-curl": "Performs remote request operations.",
@@ -516,28 +516,31 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-10-28T17:15:58+00:00",
-            "published-time": "2026-10-28T17:16:09+00:00"
+            "time": "2026-11-18T17:13:39+00:00",
+            "published-time": "2026-11-18T17:13:48+00:00"
         },
         {
             "name": "symfony/dotenv",
-            "version": "v8.1.6",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/dotenv.git",
-                "reference": "4ea87b35c75f7052309ec9735c0eb5c1fd7d2182"
+                "reference": "1da3ae3c05f4ea227986ad01dcb8d9190b7bafaa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/dotenv/zipball/4ea87b35c75f7052309ec9735c0eb5c1fd7d2182",
-                "reference": "4ea87b35c75f7052309ec9735c0eb5c1fd7d2182",
+                "url": "https://api.github.com/repos/symfony/dotenv/zipball/1da3ae3c05f4ea227986ad01dcb8d9190b7bafaa",
+                "reference": "1da3ae3c05f4ea227986ad01dcb8d9190b7bafaa",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1"
             },
+            "conflict": {
+                "symfony/console": "<8.2"
+            },
             "require-dev": {
-                "symfony/console": "^7.4|^8.0",
+                "symfony/console": "^8.2",
                 "symfony/process": "^7.4|^8.0"
             },
             "type": "library",
@@ -571,7 +574,7 @@
                 "environment"
             ],
             "support": {
-                "source": "https://github.com/symfony/dotenv/tree/v8.1.6"
+                "source": "https://github.com/symfony/dotenv/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -591,21 +594,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-26T10:31:34+00:00",
-            "published-time": "2026-08-30T21:43:37+00:00"
+            "time": "2026-10-22T16:53:57+00:00",
+            "published-time": "2026-11-28T12:12:28+00:00"
         },
         {
             "name": "t2/admin",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-admin-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-admin-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/blocks": "8.36.0",
-                "t2/config": "8.36.0",
-                "t2/extensions": "8.36.0"
+                "t2/blocks": "8.37.0",
+                "t2/config": "8.37.0",
+                "t2/extensions": "8.37.0"
             },
             "type": "package",
             "autoload": {
@@ -626,10 +629,10 @@
         },
         {
             "name": "t2/assets",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-assets-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-assets-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2"
@@ -653,17 +656,17 @@
         },
         {
             "name": "t2/block-library",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-block-library-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-block-library-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/blocks": "8.36.0",
-                "t2/config": "8.36.0",
-                "t2/icons": "8.36.0",
-                "t2/utils": "8.36.0"
+                "t2/blocks": "8.37.0",
+                "t2/config": "8.37.0",
+                "t2/icons": "8.37.0",
+                "t2/utils": "8.37.0"
             },
             "type": "package",
             "autoload": {
@@ -684,16 +687,16 @@
         },
         {
             "name": "t2/blocks",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-blocks-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-blocks-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/config": "8.36.0",
-                "t2/registry": "8.36.0",
-                "t2/utils": "8.36.0"
+                "t2/config": "8.37.0",
+                "t2/registry": "8.37.0",
+                "t2/utils": "8.37.0"
             },
             "type": "package",
             "autoload": {
@@ -715,10 +718,10 @@
         },
         {
             "name": "t2/config",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-config-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-config-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2"
@@ -742,16 +745,16 @@
         },
         {
             "name": "t2/editor",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-editor-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-editor-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/config": "8.36.0",
-                "t2/icons": "8.36.0",
-                "t2/utils": "8.36.0"
+                "t2/config": "8.37.0",
+                "t2/icons": "8.37.0",
+                "t2/utils": "8.37.0"
             },
             "type": "package",
             "autoload": {
@@ -772,17 +775,17 @@
         },
         {
             "name": "t2/extension-library",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-extension-library-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-extension-library-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/config": "8.36.0",
-                "t2/extensions": "8.36.0",
-                "t2/icons": "8.36.0",
-                "t2/utils": "8.36.0"
+                "t2/config": "8.37.0",
+                "t2/extensions": "8.37.0",
+                "t2/icons": "8.37.0",
+                "t2/utils": "8.37.0"
             },
             "type": "package",
             "autoload": {
@@ -803,16 +806,16 @@
         },
         {
             "name": "t2/extensions",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-extensions-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-extensions-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/config": "8.36.0",
-                "t2/registry": "8.36.0",
-                "t2/utils": "8.36.0"
+                "t2/config": "8.37.0",
+                "t2/registry": "8.37.0",
+                "t2/utils": "8.37.0"
             },
             "type": "package",
             "autoload": {
@@ -833,14 +836,14 @@
         },
         {
             "name": "t2/icons",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-icons-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-icons-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/utils": "8.36.0"
+                "t2/utils": "8.37.0"
             },
             "type": "package",
             "autoload": {
@@ -861,10 +864,10 @@
         },
         {
             "name": "t2/registry",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-registry-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-registry-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2"
@@ -889,23 +892,23 @@
         },
         {
             "name": "t2/t2",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-t2-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-t2-8.37.0.zip"
             },
             "require": {
-                "t2/admin": "8.36.0",
-                "t2/assets": "8.36.0",
-                "t2/block-library": "8.36.0",
-                "t2/blocks": "8.36.0",
-                "t2/config": "8.36.0",
-                "t2/editor": "8.36.0",
-                "t2/extension-library": "8.36.0",
-                "t2/extensions": "8.36.0",
-                "t2/icons": "8.36.0",
-                "t2/registry": "8.36.0",
-                "t2/utils": "8.36.0"
+                "t2/admin": "8.37.0",
+                "t2/assets": "8.37.0",
+                "t2/block-library": "8.37.0",
+                "t2/blocks": "8.37.0",
+                "t2/config": "8.37.0",
+                "t2/editor": "8.37.0",
+                "t2/extension-library": "8.37.0",
+                "t2/extensions": "8.37.0",
+                "t2/icons": "8.37.0",
+                "t2/registry": "8.37.0",
+                "t2/utils": "8.37.0"
             },
             "type": "wordpress-plugin",
             "license": [
@@ -921,14 +924,14 @@
         },
         {
             "name": "t2/utils",
-            "version": "8.36.0",
+            "version": "8.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://t2-packages.teft.io/build/t2-utils-8.36.0.zip"
+                "url": "https://t2-packages.teft.io/build/t2-utils-8.37.0.zip"
             },
             "require": {
                 "php": ">=7.2",
-                "t2/registry": "8.36.0"
+                "t2/registry": "8.37.0"
             },
             "type": "package",
             "autoload": {
