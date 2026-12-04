@@ -1,7 +1,15 @@
 .wp-block-image {
+	--caption-gap: var(--wp--custom--t-2--caption--gap, var(--wp--preset--spacing--30));
 	display: flex;
 	flex-direction: column;
-	gap: var(--wp--custom--t-2--caption--gap, var(--wp--preset--spacing--30));
+	gap: var(--caption-gap);
+
+	/* Aligned images are displayed as table by core, where gap has no effect */
+	&.aligncenter > figcaption,
+	&.alignleft > figcaption,
+	&.alignright > figcaption {
+		margin-block-start: var(--caption-gap);
+	}
 }
 
 .wp-block-image img {
