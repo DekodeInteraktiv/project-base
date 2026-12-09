@@ -5,4 +5,15 @@
 	<config name="testVersion" value="8.5-" />
 	<exclude-pattern>languages/*.php</exclude-pattern>
 	<rule ref="Dekode" />
+
+	<!-- REST endpoints must have a permission_callback that checks a capability. See documentation/rest-permission-callback.md. -->
+	<rule ref="./tools/phpcs/Dekode/Sniffs/Security/RestPermissionCallbackSniff.php" />
+
+	<!-- Sniffs follow PHP_CodeSniffer's own naming: files are named after their class and its API is camelCase. -->
+	<rule ref="WordPress.Files.FileName">
+		<exclude-pattern>tools/phpcs/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.NamingConventions.ValidVariableName.UsedPropertyNotSnakeCase">
+		<exclude-pattern>tools/phpcs/*</exclude-pattern>
+	</rule>
 </ruleset>

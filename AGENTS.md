@@ -105,6 +105,12 @@ requestToExternal: ( request ) => request.startsWith( '@t2/' ) ? [ 't2', request
 | `composer build` | Install PHP dependencies |
 | `npm run wp-env start` | Start local WordPress environment (Docker) |
 
+## REST API Endpoints
+
+- Every `register_rest_route()` endpoint needs a `permission_callback` that checks a capability with `current_user_can()` — `is_user_logged_in()` or a nonce is not enough. PHPCS enforces this (`Dekode.Security.RestPermissionCallback`).
+- Pass the route arguments as a literal array so the sniff can read them.
+- Never silence the sniff to get a green build. For an endpoint that must be public, follow `documentation/rest-permission-callback.md`.
+
 ## Internationalization
 
 - **Write all strings in English** — never write Norwegian (or any other language) directly in source code; leave translation to the `.pot`/`.po` workflow.
