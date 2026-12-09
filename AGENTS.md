@@ -105,11 +105,12 @@ requestToExternal: ( request ) => request.startsWith( '@t2/' ) ? [ 't2', request
 | `composer build` | Install PHP dependencies |
 | `npm run wp-env start` | Start local WordPress environment (Docker) |
 
-## REST API Endpoints
+## Security Sniffs
 
-- Every `register_rest_route()` endpoint needs a `permission_callback` that checks a capability with `current_user_can()` — `is_user_logged_in()` or a nonce is not enough. PHPCS enforces this (`Dekode.Security.RestPermissionCallback`).
-- Pass the route arguments as a literal array so the sniff can read them.
-- Never silence the sniff to get a green build. For an endpoint that must be public, follow `documentation/rest-permission-callback.md`.
+Project-specific PHPCS sniffs in `tools/phpcs/Dekode/` run with `composer lint`. See `documentation/security-sniffs.md` for each sniff and for adding one.
+
+- Never silence a security sniff to get a green build. A real exception needs a `phpcs:ignore` with the full error code and a reason.
+- **REST endpoints** (`Dekode.Security.RestPermissionCallback`): every `register_rest_route()` endpoint needs a `permission_callback` that checks a capability with `current_user_can()` — `is_user_logged_in()` or a nonce is not enough. Pass the route arguments as a literal array so the sniff can read them.
 
 ## Internationalization
 

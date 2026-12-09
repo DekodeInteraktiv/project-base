@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<ruleset name="Dekode">
+	<description>Dekode security sniffs. Every sniff in Sniffs/ is part of the standard.</description>
+</ruleset>
