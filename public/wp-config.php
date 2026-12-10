@@ -27,7 +27,7 @@ if ( file_exists( $app_root . '/.env' ) ) {
  * @return mixed
  */
 function env( string $key, $default = '' ) { // phpcs:ignore NeutronStandard.Functions.TypeHint.NoArgumentType, NeutronStandard.Functions.TypeHint.NoReturnType, Universal.NamingConventions.NoReservedKeywordParameterNames.defaultFound
-	$value = $_ENV[ $key ] ?? $default; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+	$value = $_ENV[ $key ] ?? $default; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Environment configuration, not request input.
 
 	// Return bool value for 'true' or 'false'.
 	switch ( $value ) {
@@ -120,7 +120,7 @@ define( 'CONCATENATE_SCRIPTS', env( 'CONCATENATE_SCRIPTS', false ) );
 define( 'WP_REDIS_DISABLED', env( 'WP_REDIS_DISABLED', false ) );
 
 if ( defined( 'WP_CLI' ) && WP_CLI && env( 'MYSQLI_DEFAULT_SOCKET' ) ) {
-	ini_set( 'mysqli.default_socket', env( 'MYSQLI_DEFAULT_SOCKET' ) ); // phpcs:ignore
+	ini_set( 'mysqli.default_socket', env( 'MYSQLI_DEFAULT_SOCKET' ) ); // phpcs:ignore WordPress.PHP.IniSet.Risky
 }
 
 // Multisite.
