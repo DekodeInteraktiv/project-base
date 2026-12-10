@@ -1,7 +1,7 @@
 {
 	"name": "dekode/project-base",
 	"description": "Dekode WordPress boilerplate with modern development tools, easier configuration, and an improved folder structure",
-	"license": "GPL-3.0-or-later",
+	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=8.5",
 		"composer/installers": "~2.3.0",
