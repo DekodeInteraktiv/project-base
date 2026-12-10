@@ -1123,22 +1123,28 @@
         },
         {
             "name": "dekode/coding-standards",
-            "version": "6.6.0",
+            "version": "6.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/DekodeInteraktiv/coding-standards.git",
-                "reference": "7435f1e935b1285527ef12c77f1e5c2e017ebfee"
+                "reference": "84b30c04f386be09aceb985e386d2ac3ff6ef50c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/DekodeInteraktiv/coding-standards/zipball/7435f1e935b1285527ef12c77f1e5c2e017ebfee",
-                "reference": "7435f1e935b1285527ef12c77f1e5c2e017ebfee",
+                "url": "https://api.github.com/repos/DekodeInteraktiv/coding-standards/zipball/84b30c04f386be09aceb985e386d2ac3ff6ef50c",
+                "reference": "84b30c04f386be09aceb985e386d2ac3ff6ef50c",
                 "shasum": ""
             },
             "require": {
                 "dealerdirect/phpcodesniffer-composer-installer": "~1.2.0",
+                "php": ">=8.0",
                 "phpcompatibility/phpcompatibility-wp": "~2.1.7",
+                "phpcsstandards/phpcsutils": "^1.2.3",
+                "squizlabs/php_codesniffer": "^3.13.5",
                 "wp-coding-standards/wpcs": "~3.4.1"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9.6"
             },
             "type": "phpcodesniffer-standard",
             "notification-url": "https://packagist.org/downloads/",
@@ -1161,9 +1167,9 @@
             ],
             "support": {
                 "issues": "https://github.com/DekodeInteraktiv/coding-standards/issues",
-                "source": "https://github.com/DekodeInteraktiv/coding-standards/tree/6.6.0"
+                "source": "https://github.com/DekodeInteraktiv/coding-standards/tree/6.6.1"
             },
-            "time": "2026-07-29T07:17:56+00:00"
+            "time": "2026-12-10T14:01:09+00:00"
         },
         {
             "name": "phpcompatibility/php-compatibility",
@@ -1711,5 +1717,5 @@
     "platform-overrides": {
         "php": "8.5"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
