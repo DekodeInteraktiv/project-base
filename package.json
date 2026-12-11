@@ -33,6 +33,9 @@
 		"*.css": [
 			"wp-scripts lint-style"
 		],
+		"*.php": [
+			"node tools/local/lint-staged-phpcs.js"
+		],
 		"*.{js,ts,tsx}": [
 			"prettier --write",
 			"wp-scripts lint-js"
