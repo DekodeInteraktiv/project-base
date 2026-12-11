@@ -53,7 +53,7 @@ function do_register_block_styles(): void {
 function do_override_allowed_block_types_all(): array|bool {
 	return true;
 
-	// phpcs:disable
+	// phpcs:disable Squiz.PHP.CommentedOutCode.Found, Squiz.Commenting.BlockComment.NoNewLine
 	/* return [
 		'core/block',
 		'core/button',
@@ -94,5 +94,5 @@ function do_override_allowed_block_types_all(): array|bool {
 		'woocommerce/product-tag',
 		'woocommerce/products-by-attribute',
 	]; */
-	// phpcs:disable
+	// phpcs:enable Squiz.PHP.CommentedOutCode.Found, Squiz.Commenting.BlockComment.NoNewLine
 }
