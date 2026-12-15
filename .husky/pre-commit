@@ -1,1 +1,9 @@
+# Skip instead of blocking the commit when npm is not on the hook's PATH (Git GUIs, IDE commit
+# buttons, nvm-windows, WSL/Windows mismatches). CI still lints every pull request.
+# To fix PATH for hooks on your machine, see documentation/build-workflow.md#pre-commit-hooks.
+if ! command -v npm >/dev/null 2>&1; then
+	echo "⚠ Skipping pre-commit checks: npm was not found on PATH. Files will still be checked in CI."
+	exit 0
+fi
+
 npm run lint-staged
