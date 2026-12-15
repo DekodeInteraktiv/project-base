@@ -1,0 +1,3 @@
+# Always check out text files with LF line endings, also on Windows.
+# CRLF breaks the Husky hooks (`sh` reads the trailing CR as part of the command) and fails `prettier --check`.
+* text=auto eol=lf

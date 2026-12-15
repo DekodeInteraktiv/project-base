@@ -54,3 +54,21 @@ To learn more about how to extend the default configuration, please refer to the
 ## Browsersync
 
 To learn more about how to enable browsersync, please refer to the [browsersync documentation](browsersync.md).
+
+## Pre-commit hooks
+
+[Husky](https://typicode.github.io/husky/) runs `lint-staged` before each commit: CSS and JS/TS files are linted (JS/TS is also formatted with Prettier), and PHP files are checked with PHPCS. The hooks are installed by `npm install`.
+
+The checks are skipped with a warning, rather than blocking the commit, when they cannot run on your machine:
+
+- `npm` is not on the hook's `PATH` (all checks are skipped).
+- `vendor/bin/phpcs` is missing, `php` is not on `PATH`, or the host PHP is older than the project requires (only PHPCS is skipped).
+
+CI runs the same linters on every pull request, so skipped checks are still caught there.
+
+### Troubleshooting
+
+- **Hooks are skipped because `npm` or `php` is not found**: Git runs hooks through its own `sh`, which may not have the same `PATH` as your terminal (common with Git GUIs, IDE commit buttons, nvm, and on Windows). Husky sources `~/.config/husky/init.sh` before every hook, so you can set up `PATH` or load your Node version manager there.
+- **Windows: hook fails with errors mentioning `\r` or a missing script**: the hook file was checked out with CRLF line endings. `.gitattributes` enforces LF, but an existing checkout must be refreshed once: `git rm --cached -r -q . && git reset --hard` (commit or stash your changes first).
+- **WSL**: commit from the same environment you ran `npm install` in. `node_modules` installed in WSL does not work from a Windows Git client, and vice versa.
+- **Disable the hooks on your machine**: set the environment variable `HUSKY=0`.
