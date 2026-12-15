@@ -53,4 +53,4 @@ To learn more about how to extend the default configuration, please refer to the
 
 ## Browsersync
 
-To learn more about how to enable browsersync, please refer to the [browsersync documentation](browsersync.md).
+To learn more about how to enable browsersync, please refer to the [browsersync documentation](../INSTALLATION.md#browsersync-for-live-reloading).
