@@ -143,20 +143,22 @@ Set the `MYSQLI_DEFAULT_SOCKET` in the `.env` file using the path from the Local
 1. Start the Environment
 
 ```bash
-npm wp-env start
+npm run wp-env start
 ```
 
 This command will spin up a local WordPress environment using Docker.
 
 2. Scripts
 
-- **start**: ```bash npm run wp-env start ``` Starts the wp-env environment.
-- **stop**: ```bash npm run wp-env stop ``` Stops the wp-env environment.
-- **clean**: ```bash npm run wp-env clean ``` Removes all WordPress data and resets the environment.
-- **destroy**: ```bash npm run wp-env destroy ``` Destroys the wp-env environment.
-- **logs**: ```bash npm run wp-env logs ``` Displays logs from the wp-env environment.
-- **shell**: ```bash npm run wp-env run cli bash ``` Opens a shell in the wp-env environment.
-- **cli**: ```bash npm run wp-env run cli <command> ``` Runs a command in the wp-env environment.
+| Command | Description |
+|---|---|
+| `npm run wp-env start` | Starts the wp-env environment. |
+| `npm run wp-env stop` | Stops the wp-env environment. |
+| `npm run wp-env clean` | Removes all WordPress data and resets the environment. |
+| `npm run wp-env destroy` | Destroys the wp-env environment. |
+| `npm run wp-env logs` | Displays logs from the wp-env environment. |
+| `npm run wp-env run cli bash` | Opens a shell in the wp-env environment. |
+| `npm run wp-env run cli <command>` | Runs a command in the wp-env environment. |
 
 3. Overriding `.wp-env.json` with a Local Setup
 
