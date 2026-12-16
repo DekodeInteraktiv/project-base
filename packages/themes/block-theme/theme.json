@@ -531,12 +531,12 @@
 	},
 	"templateParts": [
 		{
-			"area": "uncategorized",
+			"area": "header",
 			"name": "header",
 			"title": "Header"
 		},
 		{
-			"area": "uncategorized",
+			"area": "footer",
 			"name": "footer",
 			"title": "Footer"
 		}

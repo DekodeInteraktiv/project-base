@@ -25,9 +25,7 @@ defined( 'ABSPATH' ) || exit;
  */
 function do_after_setup_theme(): void {
 
-	// Add theme supports.
-	\add_theme_support( 'responsive-embeds' );
-	\add_theme_support( 'post-thumbnails' );
+	// Block themes already get post-thumbnails and responsive-embeds from core.
 	\add_theme_support( 'custom-logo' );
 }
 
