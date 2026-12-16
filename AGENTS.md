@@ -54,10 +54,12 @@ packages/themes/<theme-name>/
   functions.php       # Theme setup - auto-loads includes/ and build/*/block.php via glob
   templates/          # Full-page block templates (.html)
   parts/              # Reusable template parts (.html)
+  styles/             # Style variations (theme.json fragments), e.g. dark.json
+  webpack.config.js   # Extends the root config (if present) with an entry per src/blocks/*/*.css file
   src/                # Source assets (compiled by webpack)
     editor.css / editor.js   # Block editor styles/scripts
     view.css / view.js       # Frontend styles/scripts
-    blocks/                  # Per-block CSS overrides
+    blocks/<namespace>/<block>.css  # Per-block styles, e.g. blocks/core/group.css; each file is a webpack entry
   includes/           # PHP includes (auto-loaded via glob in functions.php)
   languages/          # Translation files
 ```
@@ -75,7 +77,16 @@ defined( 'ABSPATH' ) || exit;
 - `post-type-{slug}.php` - one file per custom post type
 - `taxonomies.php` - taxonomy registrations
 - `blocks.php` - block-related setup and allowed blocks
+- `block-bindings.php` - Block Bindings sources (e.g. `block-theme/copyright`)
+- `wordpress-cleanup.php` - removes unneeded WordPress head output and headers
+- `mods-{plugin}.php` - tweaks to a third-party plugin, one file per plugin (e.g. `mods-safe-svg.php`)
 - `t2-*.php` - T2 framework integration hooks
+
+## CSS
+
+- Design tokens (colours, font sizes, spacing, radius) live in `theme.json`; use the presets (`var(--wp--preset--spacing--40)`) instead of raw values.
+- Block styling goes in `theme.json` first, then in `src/blocks/<namespace>/<block>.css` for what `theme.json` cannot express.
+- Plugin block CSS is structural only (layout, positioning, resets, `fill: currentColor`). Colour, typography, spacing, gaps, padding and radius belong to the theme. A theme may know about a plugin; a plugin must never assume a theme.
 
 ## T2 Framework & Webpack
 
@@ -97,7 +108,8 @@ requestToExternal: ( request ) => request.startsWith( '@t2/' ) ? [ 't2', request
 | `npm run build` | Build all packages via Turbo |
 | `npm run start` | Start all package watchers via Turbo |
 | `npm run start-sync` | Start watchers + BrowserSync |
-| `npm run lint` | Run all linters in parallel |
+| `npm run lint` | Run all linters in parallel (`lint:css`, `lint:js`, `lint:format`, ...) |
+| `npm run lint:css:fix` / `lint:js:fix` | Auto-fix Stylelint / ESLint |
 | `npm run format` | Auto-format with Prettier |
 | `npm run create-block` | Scaffold a new Gutenberg block plugin |
 | `composer lint` | PHP CodeSniffer check |
