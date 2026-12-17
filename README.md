@@ -10,13 +10,19 @@ Short summary of the main functionality and purpose of the project.
 
 ## How to build
 
-List any steps necessary to get this project up and running on a local machine. This could consist of, but is not limited to, these points:
+The project requires PHP 8.5+, [Composer](https://getcomposer.org/) and Node.js 24 with npm 11 (the exact Node.js version is in `.nvmrc`). Run the following in the project root:
 
-- NPM/yarn installation (please include a version of node on which the install process is known to work)
-- SASS compilation
-- JS compilation
-- Composer quirks
-- Symlinking
+```bash
+composer install
+npm ci && npm run build
+```
+
+- `composer install` installs WordPress core, plugins and PHP dependencies, and symlinks everything in `packages/` into `public/content/`.
+- `npm run build` compiles the JS and CSS of all packages with `wp-scripts` (webpack and PostCSS), orchestrated by Turbo. Use `npm run start` to watch for changes during development.
+
+See [INSTALLATION.md](./INSTALLATION.md) for the full local setup (Local, wp-env, BrowserSync) and [documentation/build-workflow.md](./documentation/build-workflow.md) for how the build works.
+
+List any project-specific steps or quirks here, for example required environment variables, private Composer repositories or extra build steps.
 
 ## Custom wp-cli commands
 List and document any custom-made wp-cli commands on this site.
