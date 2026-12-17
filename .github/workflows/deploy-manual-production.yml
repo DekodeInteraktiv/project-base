@@ -18,6 +18,12 @@ on:
                 type: boolean
                 default: false
 
+# Restrict the GITHUB_TOKEN to what the deploy workflow needs.
+permissions:
+    contents: read
+    # Required to delete the build artifact after the deploy.
+    actions: write
+
 jobs:
     deploy:
         uses: 'dekodeinteraktiv/public-github-actions/.github/workflows/deploy-artifact.yml@main'

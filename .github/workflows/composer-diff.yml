@@ -3,6 +3,12 @@ on:
     pull_request:
         paths:
             - 'composer.lock'
+# Restrict the GITHUB_TOKEN to what the workflow needs.
+permissions:
+    contents: read
+    # Required to post the composer diff as a pull request comment.
+    pull-requests: write
+
 jobs:
     composer-diff:
         name: Composer Diff
