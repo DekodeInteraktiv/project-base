@@ -1,0 +1,65 @@
+name: Build
+
+on:
+    push:
+        branches: [main, stage, develop]
+    # No path filter: the job must always report a status so it can be a required check.
+    pull_request:
+        branches: [main, stage, develop]
+
+# Restrict the GITHUB_TOKEN to read-only access to the repository contents.
+permissions:
+    contents: read
+
+# Cancels all previous workflow runs for pull requests that have not completed.
+concurrency:
+    # The concurrency group contains the workflow name and the branch name for pull requests
+    # or the commit hash for any other events.
+    group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.head_ref || github.sha }}
+    cancel-in-progress: true
+
+jobs:
+    build:
+        name: Build assets
+        runs-on: ubuntu-latest
+        timeout-minutes: 10
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v5.0.0
+
+            # PostCSS reads custom media queries from vendor/t2/utils, so Composer dependencies are required.
+            - name: Get Composer cache directory
+              id: composer-cache
+              run: echo "dir=$(composer config cache-files-dir)" >> $GITHUB_OUTPUT
+
+            - name: Set up Composer caching
+              uses: actions/cache@v4.3.0
+              with:
+                  path: ${{ steps.composer-cache.outputs.dir }}
+                  key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
+                  restore-keys: |
+                      ${{ runner.os }}-composer-
+
+            - name: Set up PHP
+              uses: shivammathur/setup-php@2.40.0
+              with:
+                  php-version: '8.5'
+                  coverage: none
+                  tools: composer
+
+            - name: Install Composer dependencies
+              env:
+                  COMPOSER_AUTH: ${{ secrets.COMPOSER_AUTH }}
+              run: composer install --prefer-dist --no-progress --no-ansi --no-interaction
+
+            - name: Setup Node.js environment
+              uses: actions/setup-node@v5.0.0
+              with:
+                  node-version-file: '.nvmrc'
+                  cache: npm
+
+            - name: Install Dependencies
+              run: npm ci
+
+            - name: Build packages
+              run: npm run build
