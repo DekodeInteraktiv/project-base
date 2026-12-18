@@ -7,7 +7,7 @@
 
 declare( strict_types = 1 );
 
-namespace BlockTheme\SetupTheme;
+namespace ProjectBase\Theme\SetupTheme;
 
 defined( 'ABSPATH' ) || exit;
 

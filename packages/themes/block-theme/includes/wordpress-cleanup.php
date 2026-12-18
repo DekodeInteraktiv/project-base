@@ -8,7 +8,7 @@
 
 declare( strict_types = 1 );
 
-namespace BlockTheme\WordPressCleanup;
+namespace ProjectBase\Theme\WordPressCleanup;
 
 defined( 'ABSPATH' ) || exit;
 
