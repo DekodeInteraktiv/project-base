@@ -16,6 +16,9 @@ defined( 'ABSPATH' ) || exit;
 \add_action( 'init', __NAMESPACE__ . '\\remove_head_links' );
 \add_filter( 'wp_headers', __NAMESPACE__ . '\\remove_pingback_header' );
 
+// Disable the WordPress 7.2 /random/ redirect. Flush permalinks after changing this (wp rewrite flush).
+\add_filter( 'wp_enable_random_content_redirect', '__return_false' );
+
 /**
  * Remove the RSD (Really Simple Discovery) and Windows Live Writer manifest links from the head.
  *
