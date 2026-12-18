@@ -3,6 +3,9 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/build.yml':
+        - 'actions/checkout@v5.0.0'
+        - 'actions/setup-node@v5.0.0'
     '.github/workflows/composer-diff.yml':
         - 'actions/checkout@v5.0.0'
         - 'ionbazan/composer-diff-action@v1.2.0'
