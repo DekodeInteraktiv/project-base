@@ -1,9 +1,10 @@
 {
-	"$schema": "https://turbo.build/schema.json",
+	"$schema": "https://turborepo.dev/schema.json",
 	"globalDependencies": ["webpack.config.js", "postcss.config.js", "composer.lock"],
 	"tasks": {
 		"build": {
 			"dependsOn": ["^build"],
+			"inputs": ["src/**", "package.json", "webpack.config.js"],
 			"outputs": ["build/**"]
 		},
 		"start": {
