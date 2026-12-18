@@ -8,7 +8,7 @@
 
 declare( strict_types = 1 );
 
-namespace BlockTheme\ModsSafeSVG;
+namespace ProjectBase\Theme\ModsSafeSVG;
 
 defined( 'ABSPATH' ) || exit;
 
