@@ -6,7 +6,7 @@
  */
 
 declare( strict_types = 1 );
-namespace BlockTheme\T2Icons;
+namespace ProjectBase\Theme\T2Icons;
 
 defined( 'ABSPATH' ) || exit;
 

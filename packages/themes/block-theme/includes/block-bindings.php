@@ -7,7 +7,7 @@
 
 declare( strict_types = 1 );
 
-namespace BlockTheme\BlockBindings;
+namespace ProjectBase\Theme\BlockBindings;
 
 defined( 'ABSPATH' ) || exit;
 
