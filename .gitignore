@@ -27,6 +27,11 @@ wp-translation-downloader.lock
 # Composer
 vendor
 
+# Benchmarks
+benchmarks/js/.baseline
+benchmarks/page/results
+benchmarks/php/.phpbench
+
 # Composer Plugins
 plugins/*/wp-content
 plugins/*/composer.lock

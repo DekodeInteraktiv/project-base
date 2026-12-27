@@ -8,6 +8,7 @@
 		"AUTOMATIC_UPDATER_DISABLED": true
 	},
 	"mappings": {
+		"../benchmarks": "./benchmarks",
 		"../packages": "./packages",
 		"../vendor": "./vendor",
 		"tools": "./tools",

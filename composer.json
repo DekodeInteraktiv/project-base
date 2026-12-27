@@ -17,7 +17,8 @@
 		"wpackagist-plugin/two-factor": "~0.17.0"
 	},
 	"require-dev": {
-		"dekode/coding-standards": "~6.6.0"
+		"dekode/coding-standards": "~6.6.0",
+		"phpbench/phpbench": "~1.7.1"
 	},
 	"repositories": {
 		"mu-plugins": {
