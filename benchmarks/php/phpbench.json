@@ -1,0 +1,27 @@
+{
+	"$schema": "../../vendor/phpbench/phpbench/phpbench.schema.json",
+	"runner.bootstrap": "bootstrap.php",
+	"runner.path": ".",
+	"runner.file_pattern": "class-*-bench.php",
+	"runner.php_config": {
+		"opcache.enable": 1,
+		"opcache.enable_cli": 1,
+		"opcache.file_cache": "/tmp",
+		"opcache.jit": "disable",
+		"xdebug.mode": "off"
+	},
+	"runner.iterations": 10,
+	"runner.revs": 100,
+	"runner.warmup": 1,
+	"runner.progress": "dots",
+	"storage.xml_storage_path": ".phpbench",
+	"report.generators": {
+		"summary": {
+			"extends": "aggregate",
+			"cols": ["benchmark", "subject", "set", "revs", "its", "mem_peak", "fastest", "mode", "rstdev"],
+			"expressions": {
+				"fastest": "display_as_time(min(result_time_avg), coalesce(first(subject_time_unit), \"time\"), first(subject_time_precision), first(subject_time_mode)) ~ if(first(has_baseline) = true, \" \" ~ percent_diff(min(baseline_time_avg), min(result_time_avg)), \"\")"
+			}
+		}
+	}
+}

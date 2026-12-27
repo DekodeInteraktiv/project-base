@@ -5,6 +5,7 @@ Bedrock-inspired WordPress monorepo. Follow these conventions when generating co
 ## Project Structure
 
 ```
+benchmarks/      # Performance benchmarks: js/ (Vitest), php/ (PHPBench in wp-env), page/ (response time)
 documentation/   # Documentation of custom functionality
 packages/
   plugins/       # WordPress plugins (npm workspace)
@@ -116,6 +117,9 @@ requestToExternal: ( request ) => request.startsWith( '@t2/' ) ? [ 't2', request
 | `composer lint-fix` | PHP CodeSniffer auto-fix |
 | `composer build` | Install PHP dependencies |
 | `npm run wp-env start` | Start local WordPress environment (Docker) |
+| `npm run bench:js` | Run JS/TS benchmarks (Vitest) |
+| `npm run bench:php` | Run PHP benchmarks against WordPress (PHPBench, needs wp-env running) |
+| `npm run bench:page -- <path>` | Time the response of a URL (needs wp-env running) |
 
 ## Internationalization
 
@@ -126,6 +130,16 @@ requestToExternal: ( request ) => request.startsWith( '@t2/' ) ? [ 't2', request
 ## Testing
 
 No test infrastructure exists. Do not scaffold tests.
+
+## Benchmarking
+
+`benchmarks/` holds performance benchmarks, not tests: they do not check behaviour and nothing runs them in CI. See `documentation/benchmarking.md`.
+
+- JS/TS: `benchmarks/js/*.bench.{js,ts}`, using the Vitest 5 `bench` fixture (`test('...', async ({ bench }) => { await bench.compare(...) })`). The top-level `bench()` of Vitest 4 no longer exists.
+- PHP: `benchmarks/php/class-*-bench.php`, namespace `ProjectBase\Benchmarks`, configured with `PhpBench\Attributes`. WordPress is loaded, so use real APIs and never stub them. Wrap anything that writes to the database in `START TRANSACTION` / `ROLLBACK`.
+- PHP benchmarks only run inside wp-env (`npm run bench:php`); the host PHP has no WordPress to load.
+- `vitest`, `vite` and `phpbench/phpbench` are root dev dependencies. Do not add them to packages.
+- Never report a timing difference without running the unchanged code twice first: the difference between identical runs is the noise floor.
 
 ## Agent Workflow
 

@@ -24,7 +24,9 @@
 		"postcss-nesting": "^14.0.3",
 		"prettier": "^3.10.2",
 		"syncpack": "^15.4.0",
-		"turbo": "^2.11.13"
+		"turbo": "^2.11.13",
+		"vite": "^8.4.6",
+		"vitest": "^5.1.2"
 	},
 	"engines": {
 		"node": ">=24.18.0",
@@ -42,6 +44,10 @@
 	"packageManager": "npm@11.16.0",
 	"private": true,
 	"scripts": {
+		"bench": "npm-run-all bench:js bench:php",
+		"bench:js": "vitest bench --run --reporter=verbose",
+		"bench:page": "node benchmarks/page/server-timing.js",
+		"bench:php": "wp-env run cli --env-cwd=/var/www/benchmarks/php ../../vendor/bin/phpbench run --report=summary",
 		"browsersync:start": "node browsersync.config.js",
 		"build": "turbo run build",
 		"clean": "turbo run clean && rm -rf node_modules",

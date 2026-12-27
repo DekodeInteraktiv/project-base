@@ -28,7 +28,9 @@
 - phpcs.xml.dist
 - postcss.config.js
 - turbo.json
+- vitest.config.mjs
 - webpack.config.js
+- benchmarks/***
 - documentation/***
 - tools/***
 - node_modules/***

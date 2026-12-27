@@ -24,6 +24,16 @@ See [INSTALLATION.md](./INSTALLATION.md) for the full local setup (Local, wp-env
 
 List any project-specific steps or quirks here, for example required environment variables, private Composer repositories or extra build steps.
 
+## Benchmarking
+
+Performance benchmarks live in `benchmarks/` and are never deployed. See [documentation/benchmarking.md](./documentation/benchmarking.md) for how to write one and how to compare a change with the code before it.
+
+```bash
+npm run bench:js     # JS/TS functions (Vitest)
+npm run bench:php    # PHP against WordPress (PHPBench, needs wp-env running)
+npm run bench:page -- /sample-page/    # response time of a URL (needs wp-env running)
+```
+
 ## Custom wp-cli commands
 List and document any custom-made wp-cli commands on this site.
 
